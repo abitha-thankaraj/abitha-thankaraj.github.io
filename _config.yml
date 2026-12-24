@@ -1,0 +1,18 @@
+title: Notes
+description: Notes by Abitha Thankaraj
+author: Abitha Thankaraj
+url: https://abitha-thankaraj.github.io
+baseurl: ""
+layouts_dir: notes/_layouts
+permalink: /notes/:title/
+theme: null
+plugins: [jekyll-feed]
+feed:
+  path: /notes/feed.xml
+defaults:
+  - scope:
+      path: notes
+      type: posts
+    values:
+      layout: default
+exclude: [Gemfile, Gemfile.lock, vendor]

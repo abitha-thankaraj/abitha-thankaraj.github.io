@@ -1,0 +1,23 @@
+---
+layout: default
+title: Notes
+---
+<div class="listing wrap">
+<h1>Notes</h1>
+<ul class="notes">
+  {% for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y/%m/%d' }}</time>
+    <span>
+      {% if post.external %}
+      <small>[External]</small> <a href="{{ post.external | escape }}">{{ post.title | escape }}</a>
+      {% else %}
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      {% endif %}
+    </span>
+  </li>
+  {% else %}
+  <li><span style="grid-column: 1 / -1">No published notes yet.</span></li>
+  {% endfor %}
+</ul>
+</div>

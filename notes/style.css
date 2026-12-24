@@ -1,0 +1,65 @@
+/* Measured on https://gregorygundersen.com/blog/2020/06/21/blog-theme/
+   and https://gregorygundersen.com/blog/ in a desktop browser. */
+html {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+  color: #000;
+  font-size: 16px;
+  line-height: 24px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body { margin: 0 0 120px; }
+.wrap { max-width: 700px; margin-inline: auto; }
+nav { margin-block: 15px; }
+nav ul { list-style: none; padding: 0; margin-block: 0; }
+nav li { display: inline; margin-right: 10px; }
+nav a { font-size: 12px; color: #666; text-decoration: none; }
+nav a:hover { font-weight: bold; }
+a { color: #000; }
+a:hover { text-decoration: none; }
+h1, h2, h3, h4, h5, h6, .subtitle { color: #222; font-weight: 700; }
+pre, code, kbd, samp { font-family: ui-monospace, Menlo, Consolas, monospace; }
+h1 { font-size: 32px; line-height: 1.2em; margin-block: .67em; }
+header { padding: 20px 0; border-block: 1px solid rgba(0,0,0,.1); }
+.subtitle { margin-block: 1.33em; font-size: 16px; line-height: 24px; }
+.published { font-size: 9px; font-weight: bold; text-transform: uppercase; color: #808080; }
+header time { display: block; font-size: 10px; line-height: 1.6em; }
+.article {
+  margin-block: 50px;
+  font-size: 15px;
+  line-height: 1.6em;
+  overflow-wrap: anywhere;
+}
+.article p { margin-block: 1em; }
+.article h2 {
+  font-size: 26px;
+  margin-block: .83em;
+  padding: 1em 0 16px;
+  border-bottom: 1px solid rgba(0,0,0,.2);
+}
+.article ul { padding-inline: 15px; }
+.article blockquote { margin: 0; padding: 0 1em; color: #777; border-left: .25em solid #ddd; }
+.article hr { margin: 33px auto; width: 70px; border: 0; border-top: 1px solid #4d4d4d; }
+figure, .figure, div.highlight { border-block: 1px solid rgba(0,0,0,.2); }
+figure, .figure { margin-inline: 0; padding-block: 20px; }
+.article summary { cursor: pointer; }
+#implementation-details[open] { background: #eee; padding: 1em; }
+#implementation-details p:last-child { margin-bottom: 0; }
+.message-flow pre { width: fit-content; margin-inline: auto; font-size: min(13px, 3.8vw); }
+figcaption, .caption { display: inline-block; padding-top: 15px; font-size: 13px; }
+.caption-label { font-weight: bold; }
+img, video, svg { max-width: 100%; height: auto; }
+div.highlight { font-size: 13px; line-height: 1.3em; }
+pre, table { display: block; max-width: 100%; overflow-x: auto; }
+.footnote, .footnote-ref { line-height: 0; }
+.footnotes { font-size: 12px; color: #808080; }
+.footnotes ol { padding-left: 15px; }
+/* Keep the date-first notes list, using the live index type scale. */
+.listing { margin-block: 80px 100px; }
+.notes { list-style: none; padding: 0; }
+.notes li { display: grid; grid-template-columns: 86px 1fr; margin-block: 0 25px; }
+.notes time, .notes small { font-size: 12px; font-weight: bold; color: #4d4d4d; }
+.notes a { font-size: 18px; font-weight: bold; text-decoration: none; }
+.notes a:hover { text-decoration: underline; }
+@media screen and (max-width: 700px) { body { margin-inline: 7px; } }
+@media screen and (max-width: 440px) { .notes li { grid-template-columns: 1fr; } }
